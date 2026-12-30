@@ -1,0 +1,32 @@
+# Dados pessoais: nunca versionar
+Pessoas.xlsx
+Pessoas*.xlsx
+!Pessoas.exemplo.xlsx
+crachas/
+
+# Fontes (licenças não permitem redistribuição)
+fontes/
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos temporários do Office
+~$*
+.~lock.*
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Outros
+*.log
+.env
